@@ -1,0 +1,10 @@
+{
+  "bucket_name": "dataetlpipeline-1",
+  "object_name": "sample.json",
+  "data": {
+    "name": "nicky",
+    "age": 30,
+    "city": "new york",
+    "skill": ["python","aws","java"]
+  }
+}

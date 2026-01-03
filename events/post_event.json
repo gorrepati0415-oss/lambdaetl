@@ -1,0 +1,7 @@
+{
+  "httpMethod": "POST",
+  "body": "{\n  \"bucket_name\": \"dataetlpipeline-1\",\n  \"object_name\": \"text.json\",\n  \"data\": {\n    \"name\": \"nicky\",\n    \"age\": 30,\n    \"city\": \"new york\",\n    \"skill\": [\"python\",\"aws\",\"java\"]\n  }\n}",
+  "path": "/upload_data",
+  "resource": "/upload_data",
+  "headers": {"Content-Type": "application/json"}
+}
